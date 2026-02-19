@@ -13,3 +13,5 @@ __pycache__/
 # Virtual env
 .venv/
 env/
+.DS_Store
+.ipynb_checkpoints/
