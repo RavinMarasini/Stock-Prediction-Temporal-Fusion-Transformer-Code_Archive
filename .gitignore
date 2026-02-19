@@ -1,0 +1,15 @@
+# Large folders
+TFT CODES/
+nTFT/
+New/
+keras_tuner_random_dir*/
+tft_tuning/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual env
+.venv/
+env/
