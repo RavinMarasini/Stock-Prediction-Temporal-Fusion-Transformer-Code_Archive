@@ -53,3 +53,4 @@ The model gave mae at around 0.02 which is indicates model is working fine.
 The model is inside nTFT folder of this repo.
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
+# Stock-Prediction-Temporal-Fusion-Transformer
